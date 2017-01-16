@@ -20,9 +20,9 @@ Follow to http://exist-db.org/exist/apps/doc/quickstart.xml
     5. Installing Files    
     6. Processing  
     7. (Windows and Linux only) Start Menu and/or Desktop Shortcut Options  
-  3. Launch:  
-    * via menu  
-    * `java -jar [install path]/bin/start.jar`
+3. Launch:  
+  * via menu  
+  * `java -jar [install path]/bin/start.jar`
 
 
 
