@@ -22,7 +22,8 @@ Follow to http://exist-db.org/exist/apps/doc/quickstart.xml
     7. (Windows and Linux only) Start Menu and/or Desktop Shortcut Options  
 3. Launch:  
   * via menu  
-  * `java -jar [install path]/bin/start.jar`
+  * `java -jar [install path]/bin/start.jar`  
+4. Find: http://localhost:8080/exist/
 
 
 
