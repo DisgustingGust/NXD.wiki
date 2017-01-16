@@ -1,5 +1,31 @@
 #Native XML databases
 
+##eXist-db
+###Overview
+* Open source software project for NoSQL databases built on XML technology.
+* Current version: eXist 2.2
+
+###Install Guide:  
+Follow to http://exist-db.org/exist/apps/doc/quickstart.xml  
+
+1. Download:  
+  * Official: https://bintray.com/existdb/releases/exist/2.2/view  
+2. Installation:  
+  1. Run jar: `java -jar eXist-setup-[version]-revXXXXX.jar`  
+  2. Follow installation steps:
+    1. Choose the Installation Directory  
+    2. Choose the Data Directory  
+    3. Choose the Admin Password  
+    4. Select the Packs To Install    
+    5. Installing Files    
+    6. Processing  
+    7. (Windows and Linux only) Start Menu and/or Desktop Shortcut Options  
+  3. Launch:  
+    * via menu  
+    * `java -jar [install path]/bin/start.jar`
+
+
+
 ##MarkLogic Developer
 ###Overview
 * Free, full-featured version of MarkLogic that allows developers to build MarkLogic-based applications with up to 1 TB of data.  
