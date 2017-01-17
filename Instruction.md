@@ -48,6 +48,11 @@ Official guide: https://docs.marklogic.com/guide/installation/procedures#id_2896
     2. `sudo apt-get install alien`  
     3. `sudo alien --to-deb --verbose [filename]`  
   1. Step 1
-    1. `sudo dpkg -i [packagename]`
+    1. `sudo dpkg -i [packagename]`  
+3. Run:  
+  1. `sudo /etc/init.d/MarkLogic start`
+
+
+
 
 
